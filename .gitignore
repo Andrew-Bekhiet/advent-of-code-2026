@@ -1,0 +1,4 @@
+.vscode/
+**/input.txt
+**/.elixir_ls/
+.DS_Store
