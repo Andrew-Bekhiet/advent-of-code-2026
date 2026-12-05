@@ -20,7 +20,7 @@ defmodule Day1 do
   end
 
   def parse_input(use_example) do
-    filename = if use_example, do: "example-input.txt", else: "input.txt"
+    filename = if use_example, do: "inputs/day1/example-input.txt", else: "inputs/day1/input.txt"
 
     filename
     |> File.read!()

@@ -2,3 +2,12 @@
 **/input.txt
 **/.elixir_ls/
 .DS_Store
+
+/_build/
+/cover/
+/deps/
+/doc/
+/.fetch
+erl_crash.dump
+*.ez
+/tmp/

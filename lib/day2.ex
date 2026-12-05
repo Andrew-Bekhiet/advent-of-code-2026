@@ -9,7 +9,9 @@ defmodule Day2 do
   }
 
   def part1(use_example) do
-    parse_input(if use_example, do: "example-input1.txt", else: "input.txt")
+    parse_input(
+      if use_example, do: "inputs/day2/example-input1.txt", else: "inputs/day2/input.txt"
+    )
     |> Enum.map(&to_waypoint_indexes/1)
     |> Enum.map(fn program ->
       program
@@ -33,7 +35,9 @@ defmodule Day2 do
   end
 
   def part2(use_example) do
-    parse_input(if use_example, do: "example-input2.txt", else: "input.txt")
+    parse_input(
+      if use_example, do: "inputs/day2/example-input2.txt", else: "inputs/day2/input.txt"
+    )
     |> Enum.map(&to_waypoint_indexes/1)
     |> Enum.map(fn program ->
       # steps_length = length(program)
